@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+
+body{
+    background-color: palegreen;
+    color:orange;
+}
+
+.wrapper{
+    width:100%;
+    background-color: maroon;
+    overflow: hidden;
+    border:2px solid blue;
+    border-radius: 15px;
+}
+
+.header-mn{
+    height: 146px;
+}
+
+.header-lft{
+    width:30%; float: left; height: 115px; padding:20px;
+}
+
+.header-lft img{
+    border-radius: 50%;
+}
+
+.header-rgt{
+    width:25%; float:right; height: 115px; font-size: larger; line-height: 30px; padding-top: 20px; color:pink;
+}
+
+.txt-lnk{
+    color:red; text-decoration: none;
+}
+
+.txt-lnk:hover{
+    color:yellow; text-decoration: underline; font-family: cursive; text-transform: uppercase;
+}
+
+.menu{
+    height: 45px; background-color: lightgrey;
+}
+
+.menu ul{
+    padding:15px; list-style: none;
+}
+
+.menu li{
+    float: left; padding:0px 30px;
+}
+
+.menu li a{
+    color:orangered; text-decoration: none;
+}
+
+.menu li a:hover{
+    color:blue; padding:5px 30px; background-color: cyan; display: block; border-radius: 50%; text-decoration: underline; 
+}
+
+.banner-mn{
+    height: 240px;padding:2px;
+}
+
+.banner-lft{
+    width:69%; float: left;height: 235px;
+}
+
+.banner-rht{
+    width:29%; float: right;height: 240px; 
+}
+
+.tit-sty{
+    height: 40px; background-color: gray; text-align: center; font-size: x-large; font-family: cursive; line-height: 30px;
+}
+
+.banner-rht input{
+    width:90%;height:25px; margin:1px 10px; padding:0px 10px; border-radius: 15px;
+}
+
+.banner-rht select{
+    width:96%;height:25px; margin:1px 10px; padding:0px 10px; border-radius: 15px;
+}
+
+.banner-rht textarea{
+    width:90%;height:35px; margin:1px 10px; padding:0px 10px; border-radius: 15px;
+}
+
+.btn-lnk{
+    background-color: wheat; color:maroon; float: right;margin:7px 8px ; padding:5px 9px; border-radius: 10px;
+}
+.content-mn{
+    padding:20px;
+}
+.content-lft{
+    display: block;
+
+}
+.tit-sty-header{
+    background-color: gray;
+    font-size: x-large;
+    text-align: center;
+    line-height: 30px;
+    padding: 10px;
+    width: 100%;
+    font-family: cursive;
+    margin-bottom: 10px;
+    margin-top: 0px;
+}
+.maj-lnks li a{
+    color: green;
+    text-decoration: none;
+}
+.maj-lnks li::marker{
+    content: url("images/service-arrow.png");
+    
+}
+.maj-lnks li{
+    padding-bottom: 10px;
+    font-size: large;
+    text-decoration: none;
+    border-bottom: 1px dotted orange;
+}
+.maj-lnks li a:hover{
+    color: blue;
+    text-decoration: underline;
+    font-family: cursive;
+}
+.content-lft{
+    width: 25%;
+    height: 400px;
+    float: left;
+}
+.content-mn{
+    padding: 5px;
+    padding-left: 30px;
+}
+.content-rgt{
+    width: 65%;
+    height: 400px;
+    float: right;
+}
+.tit-sty2{
+    background-color: gray;
+    font-size: x-large;
+    text-align: center;
+    line-height: 30px;
+    padding: 10px;
+    width: 180px;
+    font-family: cursive;
+    margin-bottom: 10px;
+    margin-top: 0px;
+    width: 100%;
+
+}
+.content-rgt img{
+    float: left;
+}
+.content-rgt p{
+    font-size: large;
+    text-align: justify;
+    padding: 10px 0px 10px 0px;
+    margin: 10px;
+}
+.clr{
+    clear: both;
+}
+.footer-mn{padding:0 25px; font-size:14px; background:#333; color:#FFF; height:50px; }
+.footer-mn p{float:left; line-height:50px;}
+
+.footer-mn ul{float:right; }
+.footer-mn li{float:left; padding:0 15px; margin:17px 0; border-right:1px solid #FFF; }
+.footer-mn li a{color:#FFF; text-decoration:none; }
+.footer-mn li a:hover{color:#0CF; text-decoration:none; }
+
+
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header-mn">
+            <div class="header-lft">
+             <a href="https://svinfotech.in/"><img src="C:\Users\G Ruthvik Reddy\AppData\Local\Temp\b2fa70c9-2b00-454f-ac01-f51b0026b92e_html Proj.rar.92e\html Proj\images\logo.jpg" alt=""></a>
+            </div>
+
+            <div class="header-rgt">
+                <p>Email:<a href="#" class="txt-lnk">test_kris@gmail.com</a></p>
+                <p>PhoneNo: 9945619800 / 8901112220</p>
+            </div>
+           
+        </div>
+
+        <div class="menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="AboutUs.html">AboutUs</a></li>
+                <li><a href="clients.html">Clients</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="ContactUs.html">ContactUs</a></li>
+            </ul>
+        </div>
+
+        <div class="banner-mn">
+            <div class="banner-lft">
+                <img src="C:\Users\G Ruthvik Reddy\AppData\Local\Temp\0e872fa7-e2c0-41a5-95a0-23babf164bf3_html Proj.rar.bf3\html Proj\images\banner-1.jpg" alt="banner-1" width="535px" height="200px">
+            </div>
+
+            <div class="banner-rht">
+                <h2 class="tit-sty">our portfolio</h2>
+                <form>
+                    <input type="text" name="text" required="required" placeholder="Your Name" />
+                <input type="email" name="email" required="required" placeholder="Your Emailid" />
+                <input type="number" name="Phone Number" required="required" placeholder="Your Phone Number" />
+
+                <select>
+                <option>Web Designining</option>
+                <option>UI Designining</option>
+                <option>UI Development</option>
+                <option>Web Development</option>
+                </select>
+
+                <textarea required="required" placeholder="Message"></textarea>
+                <button class="btn-lnk">Submit</button>
+
+            </form>
+            </div>
+        </div>
+        <div class="content-mn">
+        <div class="content-lft">
+            <h1 class="tit-sty-header">major training</h1>
+    <ul class="maj-lnks">
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">UI Development</a></li>
+        <li><a href="#">UI Designing</a></li>
+        <li><a href="#">Responsive Designing</a></li>
+        <li><a href="#">Web Designing</a></li>
+    </ul>
+        </div>
+        <div class="content-rgt">
+        <div class="tit-sty2"><h2>Online training</h2></div>
+        <img src="C:\Users\G Ruthvik Reddy\AppData\Local\Temp\b3c440f2-3ecc-4839-ade7-d179153d6530_html Proj (1).rar.html Proj (1).rar\html Proj\images\welcome_img.jpg" alt="">
+        <p>KESA SOFTWARE solutions is one of the fastest growing Website Designing and Web development Company based in Dilsukhnagar,Hyderabad, India - Provides complete Website Designing and Web development Services for over 5 years now. We have a expert team of web developers, web designers, SEO experts and PHP trainers.</p>
+
+<p>We provide Web designing solutions, PHP web development, Web hosting, Joomla, Drupal, Wordpress development services, PHP training with live project, Web design training, SEO training, SEO services, Flash website, PHP Jobs, Web design India, Web designer. We provide best and cost effective web solutions to our clients globally.</p>
+
+KESA SOFTWARE solutions is a team of multiple experties of designer and php developer of more than 10 years of experience. We are have all those services in web designer in Hyderabad, web designing companies in Dilsukhnagar Hyderabad, freelance web designer in Dilsukhnagar Hyderabad, top web design company in Dilsukhnagar Hyderabad.</p>
+
+        </div>
+     </div>
+     <div class="clr"></div>
+        <div class="footer-mn">
+            <p>Copyright &copy; 2025 KESA SOFTWARE solutions . Reserved Rights</p>
+            <div class="footer-mn">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Feedback</a></li>
+                <li><a href="#">Contact us</a></li>
+            </ul>
+            </div>
+    </div>
+    
+</body>
+</html>
